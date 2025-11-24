@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "MIT"}
 authors = [
-    {name = "Your Name", email = "your.email@example.com"},
+    {name = "Rumi Allbert", email = "rumiallbert@gmail.com"},
 ]
 keywords = ["automation", "mouse", "educational", "python", "pyautogui"]
 classifiers = [
@@ -29,10 +29,10 @@ dependencies = [
 jiggler = "mouse_jiggler:main"
 
 [project.urls]
-Homepage = "https://github.com/yourusername/jiggler"
-Documentation = "https://github.com/yourusername/jiggler#readme"
-Repository = "https://github.com/yourusername/jiggler"
-Issues = "https://github.com/yourusername/jiggler/issues"
+Homepage = "https://github.com/RumiAllbert/jiggler"
+Documentation = "https://github.com/RumiAllbert/jiggler#readme"
+Repository = "https://github.com/RumiAllbert/jiggler"
+Issues = "https://github.com/RumiAllbert/jiggler/issues"
 
 [build-system]
 requires = ["hatchling"]
@@ -43,3 +43,6 @@ only-include = [
     "mouse_jiggler.py",
     "main.py",
 ]
+
+[tool.uv.workspace]
+members = ["."]
